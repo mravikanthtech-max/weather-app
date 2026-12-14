@@ -1,0 +1,10 @@
+[
+  {"name": "Bengaluru", "lat": 12.97, "lon": 77.59},
+  {"name": "Mysuru", "lat": 12.30, "lon": 76.64},
+  {"name": "Tumakuru", "lat": 13.34, "lon": 77.10},
+  {"name": "Mangaluru", "lat": 12.91, "lon": 74.86},
+  {"name": "Hubballi", "lat": 15.36, "lon": 75.12},
+  {"name": "Belagavi", "lat": 15.85, "lon": 74.50},
+  {"name": "Shivamogga", "lat": 13.93, "lon": 75.57},
+  {"name": "Hassan", "lat": 13.01, "lon": 76.10}
+]

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="manifest" href="/static/manifest.json">
+  <meta name="theme-color" content="#16325c">
+  <link rel="apple-touch-icon" href="/static/icon-192.png">
+</head>
+<body>
+  <p id="status" aria-live="polite"></p>
+
+  <main id="home">
+    <button onclick="location.hash = ''">← My location</button>
+    <h1>Weather</h1>
+    <form id="searchForm">
+      <input id="search" placeholder="Search a city" required>
+      <button>Search</button>
+    </form>
+    <div id="results" class="chips"></div>
+    <div id="history" class="chips"></div>
+    <label>Show
+      <select id="filter">
+        <option value="all">all cities</option>
+        <option value="rain">rainy</option>
+        <option value="hot">hot (30° and above)</option>
+        <option value="cool">cool (below 22°)</option>
+      </select>
+    </label>
+    <div id="cards"></div>
+  </main>
+
+  <main id="detail" hidden>
+    <button onclick="location.hash = 'cities'">☰ Cities and search</button>
+    <h2 id="cityName"></h2>
+    <p id="now"></p>
+    <section id="hourPanel">
+      <h3>Next 24 hours</h3>
+      <div id="hours"></div>
+    </section>
+    <div id="metrics"></div>
+  </main>
+
+  <script src="/static/script.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
+  </script>
+</body>
+</html>
